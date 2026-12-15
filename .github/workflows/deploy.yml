@@ -31,7 +31,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p _site/assets _site
-          cp index.html styles.css app.js photos.js _site/
+          cp index.html styles.css app.js photos.js quest-mockup.html _site/
           cp -R assets/aisyah _site/assets/
 
           owner="${GITHUB_REPOSITORY_OWNER}"
