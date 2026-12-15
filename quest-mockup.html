@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <title>Dear Aisyah Yute Pramono — Little Memory Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#10090e;--paper2:#1c0d14;--ink:#fff1f4;--muted:#c6a9b0;--rose:#ff315b;--line:#512130;--green:#ff8da3;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}button,a{font:inherit}button{color:inherit}a{color:inherit;text-decoration:none}
+    .topbar{height:76px;padding:0 clamp(20px,7vw,104px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(70,60,48,.09);background:rgba(247,243,236,.94);position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+    .brand{display:flex;align-items:center;gap:10px;font-size:10px;letter-spacing:.11em;line-height:1.15;text-transform:uppercase}.brand-mark{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#e8d9ce;color:#795f53;font:italic 22px var(--serif);letter-spacing:-.1em;padding-right:3px}.brand i{font:italic 13px var(--serif);text-transform:none;letter-spacing:0}
+    .nav{display:flex;gap:clamp(17px,3vw,40px);align-items:center;color:#887f74;font-size:11px;letter-spacing:.04em}.nav a{padding:9px 0}.nav .active{color:var(--ink);border-bottom:1px solid var(--rose)}.nav .heart{font-size:16px;color:var(--rose);vertical-align:-1px;margin-right:4px}
+    .hero{max-width:1310px;min-height:625px;margin:auto;padding:70px clamp(24px,9vw,130px) 68px;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(165,143,115,.14);border-radius:50%;left:-265px;bottom:-255px;box-shadow:0 0 0 30px rgba(165,143,115,.035),0 0 0 62px rgba(165,143,115,.025)}
+    .eyebrow{margin:0 0 20px;display:flex;align-items:center;gap:10px;color:#978d80;font-size:9px;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";width:22px;height:1px;background:var(--rose)}h1,h2,h3,p{margin-top:0}.hero h1{max-width:590px;margin-bottom:20px;font:400 clamp(44px,5.8vw,74px)/1.05 var(--serif);letter-spacing:-.045em}.hero h1 em{color:var(--rose);font-weight:400}.hero-copy>p:not(.eyebrow){color:#80796e;font:15px/1.8 var(--serif);max-width:390px}.primary{display:inline-flex;align-items:center;gap:25px;padding:15px 19px;background:#474139;color:#fffdf9;border:0;font-size:9px;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;transition:.25s}.primary:hover{background:#80685c;transform:translateY(-2px)}.primary span{font-size:15px}.hero-foot{margin:24px 0 0;color:#9b9287;font:italic 12px var(--serif)}.hero-foot b{font:16px var(--sans);color:var(--rose);margin-right:5px}
+    .collage{height:430px;max-width:410px;width:100%;justify-self:center;position:relative}.collage-back{position:absolute;inset:30px 45px 24px 46px;background:#e8ded0;transform:rotate(5deg)}.polaroid{position:absolute;top:7px;left:12%;width:68%;height:88%;padding:10px 10px 39px;background:#fffdfa;box-shadow:0 15px 40px #59452c22;transform:rotate(-3deg)}.polaroid img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 38%;filter:saturate(.88)}.polaroid-small{position:absolute;right:0;bottom:8px;width:32%;height:39%;padding:7px 7px 26px;background:white;box-shadow:0 10px 25px #59452c20;transform:rotate(7deg)}.polaroid-small img{width:100%;height:100%;object-fit:cover}.sticker{position:absolute;right:0;top:30px;width:76px;height:76px;border-radius:50%;display:grid;place-content:center;background:#d7ac97;color:#fffaf3;text-align:center;font:italic 13px/1.05 var(--serif);transform:rotate(8deg)}.spark{position:absolute;color:#b78b75;font-size:19px}.spark.s1{left:2%;top:35px}.spark.s2{right:5%;bottom:89px;font-size:13px}.collage-note{position:absolute;bottom:5px;left:15px;color:#94766a;font:italic 15px var(--serif);transform:rotate(-7deg)}
+    .quest{padding:78px clamp(20px,7vw,100px) 86px;background:#f0ece4}.quest-wrap{max-width:1150px;margin:auto}.quest-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:27px}.quest-head .eyebrow{margin-bottom:12px}.quest-head h2{margin:0;font:400 clamp(36px,4vw,52px)/1.05 var(--serif);letter-spacing:-.04em}.quest-head h2 em{color:var(--rose);font-weight:400}.quest-intro{margin:0 4px 4px 0;color:#91887d;font:italic 13px/1.6 var(--serif);text-align:right}
+    .hud{padding:15px 19px;display:flex;align-items:center;gap:16px;background:#faf8f3;border:1px solid var(--line);border-bottom:0}.level-label{min-width:95px;color:#877e73;font-size:9px;letter-spacing:.12em;text-transform:uppercase}.level-label strong{display:block;color:var(--ink);font:500 14px var(--serif);letter-spacing:0;text-transform:none;margin-top:4px}.progress-track{height:4px;flex:1;overflow:hidden;background:#e8e0d5;border-radius:9px}.progress-fill{height:100%;width:8.33%;background:#b78472;border-radius:9px;transition:width .45s}.stamp-count{white-space:nowrap;color:#8a7b69;font:italic 12px var(--serif)}.stamp-count b{font:12px var(--sans);color:#b27d68;margin-right:4px}
+    .quest-card{display:grid;grid-template-columns:.78fr 1.22fr;min-height:440px;background:#fbfaf7;border:1px solid var(--line);box-shadow:0 20px 60px rgba(69,54,36,.055)}.challenge-copy{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center}.challenge-kicker{margin-bottom:16px;color:#a27f6f;font-size:9px;letter-spacing:.16em;text-transform:uppercase}.challenge-copy h3{margin:0 0 12px;font:400 clamp(30px,3.4vw,43px)/1.08 var(--serif);letter-spacing:-.035em}.challenge-copy>p{max-width:325px;color:#827a70;font:14px/1.75 var(--serif)}.control-label{margin:16px 0 9px;color:#8e857a;font-size:8px;letter-spacing:.15em;text-transform:uppercase}.range-wrap{display:flex;align-items:center;gap:12px}.range-icon{color:#b17f70;font-size:16px}.range{width:100%;height:4px;accent-color:#ad7d6d;cursor:ew-resize}.range:disabled{opacity:.35;cursor:default}.microcopy{min-height:22px;margin:9px 0 0;color:#a1978a;font:italic 11px var(--serif)}.microcopy.done{color:var(--green)}.next-row{display:flex;align-items:center;gap:15px;margin-top:20px}.next-btn{padding:13px 16px;border:1px solid #514a40;background:#514a40;color:#fff;font-size:9px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:.2s}.next-btn:disabled{border-color:#dbd3c8;background:#e9e3d9;color:#a79d91;cursor:not-allowed}.next-btn:not(:disabled):hover{background:#887063}.quiet-link{border:0;background:none;color:#9a9085;font:italic 12px var(--serif);cursor:pointer}.quiet-link:hover{color:var(--rose)}
+    .memory-side{padding:23px;background:#f4efe7;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;min-width:0}.photo-label{width:min(100%,420px);display:flex;justify-content:space-between;margin-bottom:11px;color:#9c9285;font-size:8px;letter-spacing:.14em;text-transform:uppercase}.photo-label span:last-child{font:italic 11px var(--serif);letter-spacing:0;text-transform:none}.memory-frame{width:min(100%,420px);height:335px;padding:10px 10px 31px;background:#fffefa;box-shadow:0 11px 30px rgba(65,52,38,.13);position:relative;transform:rotate(-1deg);transition:transform .35s}.memory-frame.is-transitioning{transform:rotate(2deg) translateY(5px);opacity:.7}.memory-frame img,.memory-frame video{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:blur(var(--blur,12px)) saturate(.86);transition:filter .55s ease}.memory-frame.revealed img,.memory-frame.revealed video{filter:blur(0) saturate(.95)}.frame-caption{position:absolute;bottom:8px;left:12px;color:#8c7d70;font:italic 11px var(--serif)}.frame-index{position:absolute;bottom:8px;right:12px;color:#a49a8c;font-size:8px;letter-spacing:.1em}.hidden-heart{position:absolute;z-index:2;right:17%;bottom:24%;width:34px;height:34px;border:1px solid #fff;border-radius:50%;background:rgba(255,250,243,.9);color:#b17f70;font-size:20px;cursor:pointer;animation:pulse 1.8s infinite;box-shadow:0 3px 13px #35291d33}.mood-options{display:flex;gap:9px;position:absolute;bottom:49px;left:50%;transform:translateX(-50%);z-index:2}.mood{width:38px;height:38px;border:1px solid #fff;border-radius:50%;background:#fffdf8dd;font-size:19px;cursor:pointer;transition:.2s}.mood:hover,.mood.selected{background:#e7d6c9;transform:translateY(-3px)}
+    .challenge-kind{display:inline-flex;align-items:center;gap:6px;margin:4px 0 0;color:#9c9286;font-size:8px;letter-spacing:.1em;text-transform:uppercase}.challenge-kind i{width:5px;height:5px;border-radius:50%;background:#b98d78}
+    .how{max-width:1040px;margin:0 auto;padding:75px 24px 90px}.how h2{text-align:center;margin:0 0 34px;font:400 38px var(--serif)}.how h2 em{color:var(--rose);font-weight:400}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px 22px 20px;border:1px solid var(--line);background:#fbf9f5}.step-no{color:#b38674;font:italic 19px var(--serif)}.step h3{margin:12px 0 7px;font:400 20px var(--serif)}.step p{margin:0;color:#898176;font:12px/1.65 var(--serif)}.finish-note{margin:27px 0 0;padding:15px 18px;text-align:center;color:#887d70;background:#f0e9df;font:italic 13px var(--serif)}.finish-note strong{color:#a77c6d;font-weight:400}
+    .footer{padding:22px clamp(20px,7vw,104px);display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);color:#9a9186;font:italic 12px var(--serif)}.footer a{font:8px var(--sans);letter-spacing:.14em;text-transform:uppercase}.toast{position:fixed;z-index:10;left:50%;bottom:25px;transform:translate(-50%,18px);padding:12px 18px;background:#474139;color:#fffaf4;font:italic 13px var(--serif);opacity:0;pointer-events:none;transition:.3s;box-shadow:0 7px 24px #33291c22}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}@keyframes enter{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
+    /* Romantic funky palette: ink-black, cherry red, oxblood, and a little neon blush. */
+    body{background:radial-gradient(ellipse at 82% 10%,#42132166 0,transparent 34%),radial-gradient(ellipse at 8% 48%,#4c102044 0,transparent 28%),var(--paper);color:var(--ink)}
+    .topbar{background:rgba(16,9,14,.94);border-color:#54202d;box-shadow:0 5px 24px #0003}
+    .brand-mark{background:linear-gradient(145deg,#ff365f,#b80f3c);color:#fff4f6;box-shadow:0 0 20px #ff315b42}
+    .nav{color:#c29da7}.nav .active{color:#fff1f4;border-color:#ff315b}.nav .heart{color:#ff476b}
+    .hero:before{border-color:#ff416028;box-shadow:0 0 0 30px #ff315b0c,0 0 0 62px #ff315b08}
+    .eyebrow{color:#d4afb8}.eyebrow:before{background:#ff315b;box-shadow:0 0 11px #ff315b88}
+    .hero h1 em,.quest-head h2 em,.how h2 em{color:#ff5574;text-shadow:0 0 28px #ff315b35}
+    .hero-copy>p:not(.eyebrow){color:#d2bbc0}.hero-foot{color:#c9a9b1}.hero-foot b{color:#ff4569}
+    .primary{background:linear-gradient(105deg,#b30f3a,#ed234d);color:#fff8fa;box-shadow:0 8px 24px #b80f3c42;border:1px solid #ff6680}.primary:hover{background:linear-gradient(105deg,#d51b48,#ff4267);box-shadow:0 10px 28px #e91e4d60}
+    .collage-back{background:#471321;border:1px solid #a52b45}.polaroid,.polaroid-small{background:#f4e6e9;box-shadow:0 18px 45px #0008,0 0 0 1px #ff7a9133}.sticker{background:linear-gradient(145deg,#ff466a,#b81541);color:#fff6f7;box-shadow:0 8px 25px #e9264a55}.collage-note,.spark{color:#ff6e88}
+    .quest{background:linear-gradient(150deg,#1b0b12,#210d16 55%,#160a10)}
+    .quest-intro{color:#c0a7ad}.hud{background:#1a1015;border-color:#562334}.level-label{color:#c0a7ad}.level-label strong{color:#fff1f4}.progress-track{background:#49212e}.progress-fill{background:linear-gradient(90deg,#bd123d,#ff5273);box-shadow:0 0 12px #ff315b70}.stamp-count{color:#e2c2c9}.stamp-count b{color:#ff4268}
+    .quest-card{background:#170e13;border-color:#592335;box-shadow:0 25px 75px #0006}.challenge-kicker{color:#ff7189}.challenge-copy>p{color:#cfb8be}.control-label{color:#d4b7be}.range{accent-color:#ff315b}.range-icon{color:#ff5675}.microcopy{color:#b99da4}.microcopy.done{color:#ff91a5}
+    .next-btn{border-color:#ea214c;background:linear-gradient(100deg,#b7103b,#ed234e);color:#fff8fa;box-shadow:0 6px 18px #a30d3540}.next-btn:disabled{border-color:#4b3038;background:#2a1b21;color:#8e747b;box-shadow:none}.next-btn:not(:disabled):hover{background:linear-gradient(100deg,#e3214d,#ff5573)}.quiet-link{color:#c9a9b1}.quiet-link:hover{color:#ff7189}
+    .memory-side{background:#250e18}.photo-label{color:#d0afb7}.photo-label span:last-child{color:#f2ccd3}.memory-frame{background:#f7eaed;box-shadow:0 15px 34px #0008,0 0 0 1px #ff516b55}.frame-caption{color:#6d3743}.frame-index{color:#895763}.hidden-heart{background:#fff3f5;color:#e51d4a;border-color:#ff6c85;box-shadow:0 3px 18px #ff315b88}.mood{background:#fff2f5;color:#9e2645}.mood:hover,.mood.selected{background:#ffb1c0;color:#65152d}
+    .challenge-kind{color:#d0afb7}.challenge-kind i{background:#ff365f;box-shadow:0 0 9px #ff315b}
+    .how{color:var(--ink)}.how .eyebrow{color:#d4afb8}.step{background:linear-gradient(145deg,#1b1016,#211019);border-color:#512130;box-shadow:0 10px 25px #0002}.step-no{color:#ff7189}.step h3{color:#fff1f4}.step p{color:#c7aeb5}.finish-note{background:#30111d;border:1px solid #64263a;color:#e2c1c8}.finish-note strong{color:#ff7089}
+    .footer{background:#0c070b;border-color:#512130;color:#c4a4ac}.footer a{color:#ff7189}.toast{background:#a60d35;color:#fff6f7;box-shadow:0 8px 28px #0008;border:1px solid #ff6680}
+    ::selection{background:#c61542;color:white}:focus-visible{outline:2px solid #ff5574;outline-offset:4px}
+    @media(max-width:760px){.topbar{height:66px;padding:0 17px}.brand{font-size:8px;gap:7px}.brand-mark{width:30px;height:30px;font-size:20px}.brand i{font-size:11px}.nav{gap:13px;font-size:9px}.nav .album-link{display:none}.hero{padding:54px 8% 62px;grid-template-columns:1fr;gap:27px}.hero h1{font-size:clamp(45px,12vw,64px)}.collage{height:350px;width:min(88%,340px)}.collage-note{bottom:0}.quest{padding:57px 5% 62px}.quest-head{align-items:start;flex-direction:column}.quest-intro{text-align:left}.hud{gap:10px;padding:13px}.level-label{min-width:76px;font-size:8px}.level-label strong{font-size:12px}.stamp-count{font-size:10px}.quest-card{grid-template-columns:1fr}.challenge-copy{padding:27px 24px 20px;order:1}.memory-side{padding:20px 16px 29px;order:0}.memory-frame{height:min(73vw,360px);min-height:245px}.photo-label{width:100%}.challenge-copy h3{font-size:34px}.challenge-copy>p{font-size:13px}.steps{grid-template-columns:1fr;gap:10px}.step{display:grid;grid-template-columns:40px 1fr;column-gap:8px;padding:16px}.step-no{grid-row:span 2}.step h3{margin:0 0 4px}.how{padding:58px 6% 65px}.how h2{font-size:32px}.footer{padding:20px 17px}.footer .footer-center{display:none}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+    /* Keep the whole memory visible, and prevent hidden media/controls from leaking into the layout. */
+    [hidden]{display:none!important}
+    .memory-frame{background:#120a10;overflow:hidden}
+    .memory-frame img,.memory-frame video{object-fit:contain;background:#120a10;cursor:zoom-in}
+    .memory-frame video{max-height:100%}
+    .full-view-btn{margin-top:12px;padding:8px 12px;border:1px solid #8c3449;background:#32111d;color:#ffdce3;font-size:9px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:.2s}
+    .full-view-btn:hover{background:#7f1735;border-color:#ff5574}
+    .completion{margin-top:70px;padding:clamp(24px,5vw,56px);border:1px solid #76253d;background:linear-gradient(145deg,#1b0d14,#260e19);box-shadow:0 20px 65px #0005;animation:enter .55s both}
+    .completion h2{margin:0 0 12px;font:400 clamp(36px,5vw,58px)/1.04 var(--serif);letter-spacing:-.04em}.completion h2 em{color:#ff5574;font-weight:400}.completion-copy{max-width:510px;margin:0 0 28px;color:#d0b5bd;font:14px/1.7 var(--serif)}
+    .collection-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+    .collection-item{min-width:0;padding:9px 9px 12px;background:#f5e9ec;box-shadow:0 8px 24px #0005;transform:rotate(var(--tilt,0deg));transition:transform .25s,box-shadow .25s}
+    .collection-item:nth-child(3n){--tilt:1deg}.collection-item:nth-child(3n + 2){--tilt:-1deg}.collection-item:hover{transform:translateY(-4px) rotate(0);box-shadow:0 14px 30px #0008}
+    .collection-media{display:grid;place-items:center;width:100%;height:clamp(125px,18vw,220px);padding:4px;background:#120a10;overflow:hidden}
+    .collection-media img,.collection-media video{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+    .collection-open{display:block;width:100%;padding:7px 3px 0;border:0;background:none;color:#6d3743;text-align:left;font:italic 12px/1.35 var(--serif);cursor:zoom-in}
+    .collection-date{display:block;padding:4px 3px 0;color:#96737c;font:8px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+    .viewer{position:fixed;max-width:min(94vw,1100px);max-height:94vh;width:max-content;padding:46px 20px 18px;border:1px solid #a63350;background:#10090e;color:#fff1f4;box-shadow:0 20px 90px #000b}
+    .viewer::backdrop{background:#050306e8;backdrop-filter:blur(5px)}
+    .viewer img,.viewer video{display:block;max-width:calc(94vw - 40px);max-height:calc(88vh - 80px);width:auto;height:auto;object-fit:contain;background:#080609;margin:auto}
+    .viewer-close{position:absolute;top:8px;right:13px;border:0;background:transparent;color:#ff9aad;font-size:30px;cursor:pointer}.viewer-caption{margin:12px 0 0;color:#f4cbd3;text-align:center;font:italic 14px var(--serif)}
+    @media(max-width:760px){.completion{margin-top:48px;padding:24px 16px}.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.collection-media{height:clamp(135px,42vw,230px)}.viewer{padding:43px 12px 14px}.viewer img,.viewer video{max-width:calc(94vw - 24px);max-height:calc(85vh - 70px)}}
+    /* Plain full-photo direction: remove scrapbook frames from the media itself. */
+    .collage-back{display:none}
+    .polaroid,.polaroid-small{padding:0;background:transparent;box-shadow:none;transform:none}
+    .polaroid img,.polaroid-small img{object-fit:contain;background:transparent;filter:saturate(.96)}
+    .memory-side{background:transparent;padding:22px 26px}
+    .memory-frame{height:auto;min-height:0;max-height:none;width:100%;padding:0;overflow:visible;display:flex;flex-direction:column;align-items:center;background:transparent;box-shadow:none;transform:none}
+    .memory-frame.is-transitioning{transform:translateX(5px);opacity:.75}
+    #quest-image,#quest-video{display:block;width:100%;height:min(58vh,620px);min-height:300px;max-height:620px;object-fit:contain;background:#10090e;filter:blur(var(--blur,12px)) saturate(.92);transition:filter .55s ease;cursor:zoom-in}
+    .memory-frame.revealed #quest-image,.memory-frame.revealed #quest-video{filter:blur(0) saturate(.98)}
+    .frame-caption{position:static;align-self:flex-start;padding:13px 0 0;color:#f4cbd3;font:italic 16px/1.5 var(--serif)}
+    .frame-index{position:static;align-self:flex-end;padding-top:5px;color:#c09aa5;font-size:9px;letter-spacing:.1em}
+    .photo-label{width:100%;margin-bottom:13px}
+    .collection-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:34px 24px}
+    .collection-item,.collection-item:nth-child(3n),.collection-item:nth-child(3n + 2){padding:0;background:transparent;box-shadow:none;transform:none;transition:opacity .2s}
+    .collection-item:hover{transform:translateY(-3px);box-shadow:none;opacity:.94}
+    .collection-media{display:block;width:100%;height:auto;min-height:0;padding:0;background:transparent;overflow:visible}
+    .collection-media img,.collection-media video{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;background:#10090e}
+    .collection-open{padding:10px 0 0;color:#f1c6cf;font:italic 15px/1.45 var(--serif)}
+    .collection-date{padding:5px 0 0;color:#c0939e;font-size:9px}
+    @media(max-width:760px){.memory-side{padding:17px 15px}.memory-frame{width:100%}#quest-image,#quest-video{height:55vh;min-height:250px;max-height:520px}.collection-grid{grid-template-columns:1fr;gap:26px}.collection-media img,.collection-media video{max-height:none}.collection-open{font-size:14px}}
+    /* The opening portrait is the only framed photograph in this concept. */
+    .collage-back{display:block;inset:20px 31px 32px 55px;background:#471321;border:1px solid #ff557455;box-shadow:0 18px 50px #0005;transform:rotate(4deg)}
+    .polaroid{top:0;left:8%;width:78%;height:92%;padding:12px 12px 48px;background:linear-gradient(145deg,#fff3f5,#f3dfe5);border:1px solid #ff91a5;box-shadow:0 20px 55px #0008,0 0 0 5px #ff315b1a;transform:rotate(-2deg);z-index:1}
+    .polaroid:after{content:"";position:absolute;inset:6px;border:1px solid #d98c9b;pointer-events:none}
+    .polaroid img{width:100%;height:100%;object-fit:contain;background:#180b11;filter:saturate(.97)}
+    .polaroid-small{display:none}
+    .sticker{right:-3px;top:17px;width:83px;height:83px;background:linear-gradient(145deg,#ff5576,#c31443);border:1px solid #ffabb9;box-shadow:0 8px 26px #ff315b66;z-index:2}
+    .collage-note{left:16px;bottom:0;color:#ff7991;font-size:17px;z-index:2}
+    .hero h1{font-size:clamp(39px,5vw,66px);line-height:1.11;letter-spacing:.005em;text-transform:uppercase}
+    @media(max-width:760px){.polaroid{left:7%;width:78%;height:92%}.sticker{right:-7px;top:10px}.hero h1{font-size:clamp(37px,9vw,54px)}}
+    .hero h1{font-size:clamp(39px,4.6vw,60px);line-height:1.03;letter-spacing:-.025em}
+    .hero h1>span,.hero h1>em{display:block}
+    .hero h1 .hero-aisyah{margin-top:.08em;color:#ff5574}
+    .hero h1 .hero-surname{margin-top:.12em;font-size:.72em;letter-spacing:-.035em;white-space:nowrap;color:#ff5574}
+    @media(max-width:760px){.hero h1{font-size:clamp(38px,9vw,54px)}.hero h1 .hero-surname{font-size:.69em;letter-spacing:-.045em}}
+    /* Gloomy Edinburgh mood: cool stone, soft fog, rainy light, and restrained rose-red. */
+    :root{--paper:#101017;--paper2:#191820;--ink:#f3edf1;--muted:#b7adb8;--rose:#e4516d;--line:#453640;--green:#d58a9a}
+    body{background:radial-gradient(ellipse at 78% 16%,#55475342 0,transparent 34%),radial-gradient(ellipse at 18% 50%,#45445136 0,transparent 38%),linear-gradient(145deg,#0d0d13 0%,#18151d 52%,#100e15 100%);color:#f3edf1}
+    .topbar{background:rgba(13,13,19,.94);border-color:#41343e}
+    .nav{color:#b7acb7}.nav .active{color:#f3edf1;border-color:#cf586f}.nav .heart{color:#dc5971}
+    .hero{background:radial-gradient(ellipse at 78% 40%,#70708017,transparent 38%)}
+    .hero:before{border-color:#a5a0b01b;box-shadow:0 0 0 30px #aaa4b009,0 0 0 62px #aaa4b006}
+    .hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.16;background:repeating-linear-gradient(108deg,transparent 0 58px,#c7c2d00d 59px 60px,transparent 61px 112px);mask-image:linear-gradient(90deg,transparent,#000 42%,#000)}
+    .hero-copy,.collage{z-index:1}.eyebrow{color:#beb4c0}.eyebrow:before{background:#d64d68;box-shadow:0 0 9px #b7415c66}
+    .hero h1 em{color:#e16b81;text-shadow:0 0 24px #b13b571b}.hero-copy>p:not(.eyebrow){color:#c5bdc7}.hero-foot{color:#b9afb9}.hero-foot b{color:#e16b81}
+    .primary{background:linear-gradient(110deg,#792c43,#aa3a55);border-color:#c7556e;box-shadow:0 8px 24px #4f1e3040}.primary:hover{background:linear-gradient(110deg,#91344d,#c04761);box-shadow:0 10px 28px #87334a55}
+    .collage-back{display:block;inset:20px 31px 32px 55px;background:#27232d;border:1px solid #725663;box-shadow:0 18px 50px #0008;transform:rotate(4deg);opacity:.88}
+    .polaroid{background:linear-gradient(145deg,#e8dfe3,#cfc4cf);border-color:#a88a98;box-shadow:0 20px 55px #0009,0 0 0 5px #d44c6810}.polaroid:after{border-color:#b9a2ad}.polaroid img{background:#17151c;filter:saturate(.86) contrast(.98)}
+    .sticker{background:linear-gradient(145deg,#a94058,#672b42);border-color:#ad7180;box-shadow:0 8px 26px #35172288}.collage-note,.spark{color:#d67589}
+    .quest{position:relative;overflow:hidden;background:linear-gradient(145deg,#17151c,#21171f 60%,#17151b)}.quest:before{content:"";position:absolute;inset:0 0 auto;height:260px;pointer-events:none;background:radial-gradient(ellipse at 25% 0,#9c829014,transparent 64%),linear-gradient(180deg,#7e6d7a0b,transparent)}.quest-wrap{position:relative;z-index:1}
+    .quest-intro{color:#b7adb8}.hud{background:#17151b;border-color:#4b3b47}.level-label{color:#bcb2bf}.level-label strong{color:#f3edf1}.progress-track{background:#39313a}.progress-fill{background:linear-gradient(90deg,#91354b,#dd5973);box-shadow:0 0 10px #dd597344}.stamp-count{color:#d0c4cf}.stamp-count b{color:#da647a}
+    .quest-card{background:#15131a;border-color:#4d3945;box-shadow:0 25px 75px #0007}.challenge-kicker{color:#d67589}.challenge-copy>p,.control-label,.microcopy{color:#c2b8c3}.memory-side{background:transparent}.photo-label{color:#c1b5c1}.photo-label span:last-child{color:#e3d6df}.memory-frame{background:transparent}.memory-frame img,.memory-frame video{background:#0c0c12}.frame-caption{color:#eadde4}.frame-index{color:#b7a5b2}.full-view-btn{background:#24202a;border-color:#715360;color:#eadde4}.full-view-btn:hover{background:#40232f;border-color:#c65b73}
+    .completion{background:linear-gradient(145deg,#17141b,#21171f);border-color:#55404c;box-shadow:0 20px 65px #0007}.completion-copy{color:#c5bac6}.completion h2 em{color:#df6b81}
+    .collection-open{color:#efd8df}.collection-date{color:#bba3af}.viewer{background:#101017;border-color:#9b5266;color:#f3edf1}.viewer::backdrop{background:#05060bea}.viewer img,.viewer video{background:#09090f}.viewer-close{color:#df7b8e}.viewer-caption{color:#e7ced7}
+    .step{background:linear-gradient(145deg,#17151b,#20171f);border-color:#4a3b46}.step-no{color:#d9788b}.step h3{color:#f3edf1}.step p{color:#bdb2be}.finish-note{background:#24202a;border-color:#59414c;color:#d5c5cf}.finish-note strong{color:#e07b8e}
+    .footer{background:#0b0b11;border-color:#40333d;color:#b7aab7}.footer a{color:#de778a}.toast{background:#522435;border-color:#a64a61;color:#f8edf1}
+    @media(prefers-reduced-motion:reduce){.hero:after{display:none}}
+  </style>
+<style>
+  /* Edinburgh mood: rain-cooled stone, distant fog, and restrained rose. */
+  :root {
+    color-scheme: dark;
+    --ink: #eee8eb;
+    --muted: #b5a9b1;
+    --rose: #dc526c;
+    --rose-bright: #f06a80;
+    --stone: #17171e;
+    --stone-deep: #0d0c11;
+    --line: rgba(190, 154, 171, .2);
+  }
+  body {
+    color: var(--ink);
+    background:
+      repeating-linear-gradient(104deg, transparent 0 132px, rgba(195, 204, 221, .012) 133px, transparent 134px 265px),
+      radial-gradient(ellipse at 76% 14%, rgba(119, 128, 151, .16), transparent 34%),
+      radial-gradient(ellipse at 12% 60%, rgba(111, 82, 105, .13), transparent 38%),
+      linear-gradient(145deg, #17151c 0%, #100d13 52%, #1b1018 100%);
+    background-attachment: fixed;
+  }
+  .topbar {
+    background: rgba(13, 12, 17, .96);
+    border-color: var(--line);
+  }
+  .hero, .quest, .collection, .album, .lightbox, .dialog {
+    background-color: transparent;
+  }
+  .hero {
+    background-image:
+      radial-gradient(ellipse at 78% 18%, rgba(130, 139, 161, .14), transparent 34%),
+      linear-gradient(120deg, rgba(13, 12, 17, .94), rgba(31, 16, 25, .76));
+  }
+  .quest, .collection, .album {
+    border-color: var(--line);
+    background-image: linear-gradient(145deg, rgba(33, 30, 39, .72), rgba(20, 14, 21, .72));
+  }
+  button, a, .accent, .hero em { --accent: #df586f; }
+  .topbar a, .topbar button { color: #c2b5be; }
+  .topbar a:hover, .topbar button:hover, .topbar [aria-current="page"] { color: #f1e9ec; }
+  .hero img { filter: saturate(.88) contrast(1.02); }
+  .hero .photo-frame, .hero .frame { border-color: rgba(208, 180, 190, .68); }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">a.</span><span>a little gallery<br><i>of Aisyah</i></span></a>
+    <nav class="nav" aria-label="Main navigation"><a class="active" href="#quest">The quest</a><a class="album-link" href="#how">How to play</a><a href="#quest"><span class="heart">♡</span> My keepsakes <span id="nav-count">00</span></a></nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">A tiny adventure made of memories</p><h1><span>DEAR</span><em class="hero-aisyah">'AISYAH</em><em class="hero-surname">YUTE PRAMONO</em></h1><p>A little journey through the memories, smiles, and moments I want to keep close to you.</p><a class="primary" href="#quest">Start the quest <span>↗</span></a><p class="hero-foot"><b>♡</b> Made with love, just for you.</p></div>
+      <div class="collage" aria-label="Scrapbook preview"><div class="collage-back"></div><div class="polaroid"><img id="hero-photo" src="assets/aisyah/little-laugh.jpeg" alt="A smiling moment with Aisyah"></div><div class="polaroid-small"><img id="hero-photo-small" src="assets/aisyah/peace-sign.jpeg" alt="Another little moment"></div><div class="sticker">the<br>good<br>days ✳</div><span class="spark s1">✳</span><span class="spark s2">✳</span><div class="collage-note">collected with love ↗</div></div>
+    </section>
+
+    <section class="quest" id="quest">
+      <div class="quest-wrap">
+        <div class="quest-head"><div><p class="eyebrow">Your memory trail begins here</p><h2>The little <em>quest</em></h2></div><p class="quest-intro">One small challenge at a time.<br>Every moment is worth the reveal.</p></div>
+        <div class="hud"><div class="level-label">Your progress<strong id="level-text">Memory 01 / 12</strong></div><div class="progress-track" role="progressbar" aria-label="Quest progress"><div class="progress-fill" id="progress-fill"></div></div><div class="stamp-count"><b>✳</b><span id="stamp-count">0</span> keepsakes</div></div>
+        <article class="quest-card">
+          <div class="challenge-copy"><div class="challenge-kicker" id="challenge-kicker">Chapter 01 · Warm-up</div><h3 id="challenge-title">Slide to reveal<br>the memory</h3><p id="challenge-description">A little secret is tucked under this card. Slide the ribbon all the way across to uncover the moment.</p><div id="challenge-controls"></div><p class="microcopy" id="microcopy">A gentle swipe is all it takes.</p><div class="next-row"><button class="next-btn" id="next-btn" disabled>Next memory&nbsp; →</button><button class="quiet-link" id="back-btn" type="button">← Previous</button></div></div>
+          <div class="memory-side"><div class="photo-label"><span id="photo-label">A memory, waiting</span><span id="photo-date">15 Dec 2026</span></div><div class="memory-frame" id="memory-frame"><img id="quest-image" src="assets/aisyah/little-laugh.jpeg" alt="A memory with Aisyah"><video id="quest-video" playsinline preload="metadata" hidden></video><button class="hidden-heart" id="hidden-heart" type="button" aria-label="Find the hidden heart" hidden>♡</button><div class="mood-options" id="mood-options" hidden><button class="mood" type="button" aria-label="Joyful">☺</button><button class="mood" type="button" aria-label="Sweet">♡</button><button class="mood" type="button" aria-label="Dreamy">☁</button></div><div class="frame-caption" id="frame-caption">A little laugh, kept close</div><div class="frame-index" id="frame-index">01 / 12</div></div><button class="full-view-btn" id="full-view-btn" type="button">Open full view ↗</button><div class="challenge-kind"><i></i><span id="challenge-kind-label">Slide to uncover</span></div></div>
+        </article>
+        <section class="completion" id="completion" hidden aria-labelledby="completion-title"><p class="eyebrow">Quest complete · all keepsakes found</p><h2 id="completion-title">Every little moment,<br><em>all together.</em></h2><p class="completion-copy">You made it through the whole memory trail. Take your time with the complete album.</p><div class="collection-grid" id="collection-grid"></div></section>
+      </div>
+    </section>
+
+    <section class="how" id="how"><p class="eyebrow" style="justify-content:center">Three little steps</p><h2>How to play <em>along</em></h2><div class="steps"><article class="step"><span class="step-no">01</span><div><h3>Take a tiny challenge</h3><p>Slide to reveal, find a little heart, or pick the mood that fits the moment.</p></div></article><article class="step"><span class="step-no">02</span><div><h3>Collect a keepsake</h3><p>Each finished challenge earns a scrapbook stamp and unlocks the next memory.</p></div></article><article class="step"><span class="step-no">03</span><div><h3>Keep your favorites</h3><p>At the end, revisit the whole album and keep the moments you love close.</p></div></article></div><p class="finish-note"><strong>Gentle by design:</strong> no lives, countdown, or wrong answers. The challenges are little invitations to explore.</p></section>
+  </main>
+  <footer class="footer"><span>a little gallery of Aisyah</span><span class="footer-center">a keepsake for the lovely little things ♡</span><a href="#top">Back to top ↑</a></footer>
+  <dialog class="viewer" id="viewer" aria-label="Full-size memory"><button class="viewer-close" id="viewer-close" type="button" aria-label="Close full-size view">×</button><img id="viewer-image" alt="" hidden><video id="viewer-video" controls playsinline preload="metadata" hidden></video><p class="viewer-caption" id="viewer-caption"></p></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite">A little keepsake collected ✳</div>
+  <script src="photos.js"></script>
+  <script>
+    (()=>{
+      const items=Array.isArray(window.AISYAH_PHOTOS)?window.AISYAH_PHOTOS:[];
+      const $=s=>document.querySelector(s);
+      const image=$("#quest-image"), video=$("#quest-video"), frame=$("#memory-frame"), controls=$("#challenge-controls");
+      const viewer=$("#viewer"), viewerImage=$("#viewer-image"), viewerVideo=$("#viewer-video");
+      const completed=new Set(); let index=0; let toastTimer;
+      const tasks=["reveal","heart","mood"];
+      function caption(item){return item.caption||item.alt||"A little moment"}
+      function makeControl(task,item){
+        controls.replaceChildren();
+        if(task==="reveal"){
+          const label=document.createElement("label");label.className="control-label";label.htmlFor="reveal-range";label.textContent="Slide the ribbon to uncover";
+          const wrap=document.createElement("div");wrap.className="range-wrap";wrap.innerHTML='<span class="range-icon" aria-hidden="true">♡</span><input class="range" id="reveal-range" type="range" min="0" max="100" value="0" aria-label="Slide to reveal the photo"><span class="range-icon" aria-hidden="true">✳</span>';
+          const range=wrap.querySelector("input");range.addEventListener("input",()=>{const amount=Number(range.value);const blur=Math.max(0,12-(amount*.12));image.style.setProperty("--blur",`${blur}px`);video.style.setProperty("--blur",`${blur}px`);if(amount>=98)finish()});controls.append(label,wrap);
+        }else if(task==="heart"){
+          const label=document.createElement("p");label.className="control-label";label.textContent="Tap the tiny heart hidden in the photo";controls.append(label);$("#hidden-heart").hidden=false;
+        }else if(task==="mood"){
+          const label=document.createElement("p");label.className="control-label";label.textContent="Which little feeling fits this moment?";controls.append(label);$("#mood-options").hidden=false;
+          $("#mood-options").querySelectorAll(".mood").forEach(button=>button.addEventListener("click",()=>{button.classList.add("selected");finish()}));
+        }else{
+          const label=document.createElement("p");label.className="control-label";label.textContent="Press play and watch the moment";controls.append(label);video.addEventListener("ended",finish,{once:true});
+        }
+      }
+      function showToast(message){const el=$("#toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),1800)}
+      function finish(){if(completed.has(index))return;completed.add(index);frame.classList.add("revealed");$("#microcopy").textContent="Memory found — one little keepsake collected.";$("#microcopy").classList.add("done");$("#next-btn").disabled=index>=items.length-1;$("#stamp-count").textContent=completed.size;$("#nav-count").textContent=String(completed.size).padStart(2,"0");$("#progress-fill").style.width=`${Math.max(8.33,(completed.size/items.length)*100)}%`;showToast("A little keepsake collected ✳");if(completed.size===items.length){renderCollection();$("#completion").hidden=false;setTimeout(()=>$("#completion").scrollIntoView({behavior:"smooth",block:"start"}),250)}}
+      function openFullView(item){
+        viewerVideo.pause();viewerVideo.removeAttribute("src");viewerVideo.load();viewerImage.hidden=item.type==="video";viewerVideo.hidden=item.type!=="video";
+        if(item.type==="video"){viewerVideo.src=item.src;viewerVideo.load()}else{viewerImage.src=item.src;viewerImage.alt=item.alt||caption(item)}
+        $("#viewer-caption").textContent=caption(item);viewer.showModal();
+      }
+      function renderCollection(){
+        const grid=$("#collection-grid");grid.replaceChildren();
+        items.forEach((item,i)=>{
+          const card=document.createElement("article");card.className="collection-item";
+          const media=document.createElement("div");media.className="collection-media";
+          if(item.type==="video"){
+            const clip=document.createElement("video");clip.src=item.src;clip.controls=true;clip.playsInline=true;clip.preload="metadata";clip.setAttribute("aria-label",item.alt||caption(item));media.append(clip);
+          }else{
+            const photo=document.createElement("img");photo.src=item.src;photo.alt=item.alt||caption(item);photo.loading="lazy";media.append(photo);media.addEventListener("click",()=>openFullView(item));
+          }
+          const open=document.createElement("button");open.className="collection-open";open.type="button";open.textContent=`${caption(item)}  ↗`;open.addEventListener("click",()=>openFullView(item));
+          const date=document.createElement("span");date.className="collection-date";date.textContent=item.date||"A little memory";card.append(media,open,date);grid.append(card);
+        });
+      }
+      function render(){
+        if(!items.length){$("#challenge-title").textContent="Add a little memory";$("#challenge-description").textContent="Add photos to assets/aisyah and list them in photos.js.";$("#next-btn").disabled=true;return}
+        const item=items[index];const task=item.type==="video"?"watch":tasks[index%tasks.length];
+        $("#level-text").textContent=`Memory ${String(index+1).padStart(2,"0")} / ${items.length}`;$("#frame-index").textContent=`${String(index+1).padStart(2,"0")} / ${String(items.length).padStart(2,"0")}`;$("#photo-date").textContent=item.date||"A day to remember";$("#frame-caption").textContent=caption(item);$("#photo-label").textContent=item.type==="video"?"A little moment in motion":"A memory, waiting";
+        $("#challenge-kicker").textContent=`Chapter ${String(index+1).padStart(2,"0")} · ${task==="reveal"?"Warm-up":task==="heart"?"Little detail":task==="mood"?"A feeling":"Moving memory"}`;
+        $("#challenge-title").innerHTML=task==="reveal"?"Slide to reveal<br>the memory":task==="heart"?"Find the little<br>hidden heart":task==="mood"?"Choose its little<br>feeling":"Watch the memory<br>come alive";
+        $("#challenge-description").textContent=task==="reveal"?"A little secret is tucked under this card. Slide the ribbon all the way across to uncover the moment.":task==="heart"?"Take a closer look at the photo and tap the tiny heart hiding inside it.":task==="mood"?"Every memory has its own feeling. Choose the small icon that feels right to you.":"Let this little moment play through. The next memory will unlock when the video ends.";
+        $("#microcopy").textContent=completed.has(index)?"Memory found — one little keepsake collected.":task==="reveal"?"A gentle swipe is all it takes.":task==="heart"?"Look closely — it is tucked inside the photo.":task==="mood"?"There is no wrong answer here.":"Take your time with this one.";$("#microcopy").classList.toggle("done",completed.has(index));
+        const isVideo=item.type==="video";image.hidden=isVideo;video.hidden=!isVideo;video.pause();video.removeAttribute("src");video.style.removeProperty("--blur");image.style.removeProperty("--blur");
+        if(isVideo){video.src=item.src;video.controls=true;video.load()}else{image.src=item.src;image.alt=item.alt||caption(item)}
+        frame.classList.toggle("revealed",completed.has(index)||task==="heart"||task==="mood"||task==="watch");$("#hidden-heart").hidden=true;$("#mood-options").hidden=true;$("#mood-options").querySelectorAll(".mood").forEach(b=>b.classList.remove("selected"));
+        $("#challenge-kind-label").textContent=task==="reveal"?"Slide to uncover":task==="heart"?"Find the hidden heart":task==="mood"?"Choose a feeling":"Play the memory";$("#next-btn").disabled=!completed.has(index)||index>=items.length-1;$("#back-btn").disabled=index===0;
+        makeControl(completed.has(index)?"done":task,item);if(completed.has(index))controls.replaceChildren(Object.assign(document.createElement("p"),{className:"control-label",textContent:"Keepsake collected ✳"}));
+      }
+      $("#hidden-heart").addEventListener("click",()=>{ $("#hidden-heart").textContent="♥";finish() });
+      $("#full-view-btn").addEventListener("click",()=>{if(items[index])openFullView(items[index])});
+      $("#viewer-close").addEventListener("click",()=>{viewerVideo.pause();viewer.close()});
+      viewer.addEventListener("click",event=>{if(event.target===viewer){viewerVideo.pause();viewer.close()}});
+      viewer.addEventListener("close",()=>viewerVideo.pause());
+      $("#next-btn").addEventListener("click",()=>{if(index<items.length-1){index++;frame.classList.add("is-transitioning");setTimeout(()=>{render();frame.classList.remove("is-transitioning")},160)}});
+      $("#back-btn").addEventListener("click",()=>{if(index>0){index--;render()}});
+      document.addEventListener("keydown",event=>{if(event.key==="ArrowRight"&&!$("#next-btn").disabled)$("#next-btn").click();if(event.key==="ArrowLeft")$("#back-btn").click()});
+      let touchX=0;frame.addEventListener("touchstart",event=>{touchX=event.changedTouches[0].screenX},{passive:true});frame.addEventListener("touchend",event=>{const delta=event.changedTouches[0].screenX-touchX;if(Math.abs(delta)>70){if(delta<0&&!$("#next-btn").disabled)$("#next-btn").click();else if(delta>0)$("#back-btn").click()}},{passive:true});
+      const featured=items.find(item=>item.src==="assets/aisyah/WhatsApp Image 2026-12-15 at 22.12.34.jpeg")||items[0];if(featured){$("#hero-photo").src=featured.src;$("#hero-photo").alt=featured.alt||caption(featured)}
+      render();
+    })();
+  </script>
+</body>
+</html>
